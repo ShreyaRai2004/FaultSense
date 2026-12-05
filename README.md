@@ -24,7 +24,22 @@ The system combines data preprocessing, feature engineering, XGBoost classificat
 - Interactive Streamlit dashboard
 - Data validation and preprocessing pipeline
 
+<<<<<<< HEAD
 ## Machine Learning Workflow
+### Database Integration
+- SQLite database integration to store machine health predictions.
+- Maintains prediction history with timestamps in Indian Standard Time (IST).
+- Displays recent machine predictions and failure rates by machine type.
+- Visualizes machine failure statistics using interactive charts.
+
+### Machine Health Monitoring
+- Predicts machine failure probability using XGBoost.
+- Detects unusual operating conditions using Isolation Forest.
+- Provides SHAP-based explanations for model predictions.
+- Generates maintenance recommendations based on machine risk.
+
+## 🧠 Machine Learning Workflow
+>>>>>>> 8fdfc6c (Add SQLite prediction history and machine health analytics)
 
 ```text
 Sensor Data

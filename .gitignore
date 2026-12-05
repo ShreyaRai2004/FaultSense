@@ -15,3 +15,6 @@ models/*.joblib
 # Generated artifacts
 artifacts/*
 !artifacts/.gitkeep
+
+# Local SQLite database
+*.db
